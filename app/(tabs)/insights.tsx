@@ -51,8 +51,21 @@ export default function InsightsScreen() {
     const calculateInsights = async () => {
         const japaHistory: JapaSession[] = await StorageService.getJapaHistory();
         const recitationLogs: RecitationLog[] = await StorageService.getRecitationLogs();
-        const oneWeekAgo = new Date();
-        oneWeekAgo.setDate(oneWeekAgo.getDate() - 7);
+        
+        // Helper function to get Monday of current week
+        const getMondayOfWeek = (date: Date) => {
+            const d = new Date(date);
+            const day = d.getDay();
+            const diff = d.getDate() - day + (day === 0 ? -6 : 1); // Adjust for Sunday
+            return new Date(d.setDate(diff));
+        };
+
+        // Get current week's Monday and Sunday
+        const mondayOfWeek = getMondayOfWeek(new Date());
+        mondayOfWeek.setHours(0, 0, 0, 0);
+        const sundayOfWeek = new Date(mondayOfWeek);
+        sundayOfWeek.setDate(mondayOfWeek.getDate() + 6);
+        sundayOfWeek.setHours(23, 59, 59, 999);
 
         // --- Lifetime Calculations ---
         const lifeJapaTotal = japaHistory.reduce((sum, item) => sum + item.malas, 0);
@@ -62,21 +75,26 @@ export default function InsightsScreen() {
         setLifetimeJapa({ total: lifeJapaTotal, dailyCounts: [] });
         setLifetimeRecitations({ summary: lifeRecitationSummary });
 
-        // --- Weekly Calculations ---
-        const weeklyJapaLogs = japaHistory.filter(j => new Date(j.date) >= oneWeekAgo);
-        const weeklyRecitationLogs = recitationLogs.filter(r => new Date(r.date) >= oneWeekAgo);
+        // --- Weekly Calculations (Calendar Week: Monday-Sunday) ---
+        const weeklyJapaLogs = japaHistory.filter(j => {
+            const logDate = new Date(j.date);
+            return logDate >= mondayOfWeek && logDate <= sundayOfWeek;
+        });
+        const weeklyRecitationLogs = recitationLogs.filter(r => {
+            const logDate = new Date(r.date);
+            return logDate >= mondayOfWeek && logDate <= sundayOfWeek;
+        });
         
-        // Weekly Japa total and chart data
+        // Weekly Japa total and chart data (Monday = index 0, Sunday = index 6)
         const weekJapaTotal = weeklyJapaLogs.reduce((sum, item) => sum + item.malas, 0);
-        const dailyJapaCounts = Array(7).fill(0);
-        const today = new Date();
-        today.setHours(0, 0, 0, 0);
+        const dailyJapaCounts = Array(7).fill(0); // [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
+        
         weeklyJapaLogs.forEach(log => {
             const logDate = new Date(log.date);
             logDate.setHours(0, 0, 0, 0);
-            const diffDays = Math.round((today.getTime() - logDate.getTime()) / (1000 * 60 * 60 * 24));
+            const diffDays = Math.floor((logDate.getTime() - mondayOfWeek.getTime()) / (1000 * 60 * 60 * 24));
             if (diffDays >= 0 && diffDays < 7) {
-                dailyJapaCounts[6 - diffDays] += log.malas;
+                dailyJapaCounts[diffDays] += log.malas;
             }
         });
         setWeeklyJapa({ total: weekJapaTotal, dailyCounts: dailyJapaCounts });
@@ -118,7 +136,7 @@ export default function InsightsScreen() {
                         <Text style={[styles.metricValue, { color: '#FF8A65' }]}>{weeklyJapa.total}</Text>
                         <Text style={styles.metricLabel}>Total Mālās Recited This Week</Text>
                         <SimpleBarChart data={weeklyJapa.dailyCounts} color="#FF8A65" />
-                        <Text style={styles.chartLabel}>Last 7 Days</Text>
+                        <Text style={styles.chartLabel}>Mon - Sun (Current Week)</Text>
                     </View>
                 );
             } else { // Recitations

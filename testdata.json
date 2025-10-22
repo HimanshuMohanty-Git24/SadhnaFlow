@@ -1,0 +1,274 @@
+{
+  "japa_history": [
+    {
+      "malas": 4,
+      "date": "2025-09-13T06:30:00.000Z"
+    },
+    {
+      "malas": 6,
+      "date": "2025-09-12T07:15:00.000Z"
+    },
+    {
+      "malas": 3,
+      "date": "2025-09-11T06:45:00.000Z"
+    },
+    {
+      "malas": 5,
+      "date": "2025-09-10T07:00:00.000Z"
+    },
+    {
+      "malas": 2,
+      "date": "2025-09-09T06:30:00.000Z"
+    },
+    {
+      "malas": 1,
+      "date": "2025-09-07T06:20:00.000Z"
+    },
+    {
+      "malas": 3,
+      "date": "2025-09-06T07:10:00.000Z"
+    },
+    {
+      "malas": 2,
+      "date": "2025-09-05T06:45:00.000Z"
+    },
+    {
+      "malas": 4,
+      "date": "2025-09-04T07:30:00.000Z"
+    },
+    {
+      "malas": 2,
+      "date": "2025-09-03T06:55:00.000Z"
+    },
+    {
+      "malas": 3,
+      "date": "2025-09-02T07:20:00.000Z"
+    },
+    {
+      "malas": 2,
+      "date": "2025-09-01T06:40:00.000Z"
+    },
+    {
+      "malas": 1,
+      "date": "2025-08-29T07:00:00.000Z"
+    },
+    {
+      "malas": 2,
+      "date": "2025-08-28T06:30:00.000Z"
+    },
+    {
+      "malas": 1,
+      "date": "2025-08-27T07:15:00.000Z"
+    },
+    {
+      "malas": 3,
+      "date": "2025-08-26T06:45:00.000Z"
+    },
+    {
+      "malas": 1,
+      "date": "2025-08-24T07:30:00.000Z"
+    },
+    {
+      "malas": 2,
+      "date": "2025-08-23T06:20:00.000Z"
+    }
+  ],
+  "recitation_log": [
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 5,
+      "date": "2025-09-13T08:00:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 2,
+      "date": "2025-09-13T19:30:00.000Z"
+    },
+    {
+      "stotraId": "2",
+      "stotraTitle": "Abhinavagupta's Bhairava Stotra",
+      "count": 1,
+      "date": "2025-09-12T08:15:00.000Z"
+    },
+    {
+      "stotraId": "4",
+      "stotraTitle": "Aṣṭottara Śatanāmāvalī of Baṭuka Bhairava",
+      "count": 1,
+      "date": "2025-09-12T20:00:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 3,
+      "date": "2025-09-12T20:30:00.000Z"
+    },
+    {
+      "stotraId": "5",
+      "stotraTitle": "Bhairava Tandava Stotra",
+      "count": 2,
+      "date": "2025-09-11T08:30:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 1,
+      "date": "2025-09-11T19:15:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 7,
+      "date": "2025-09-11T20:00:00.000Z"
+    },
+    {
+      "stotraId": "2",
+      "stotraTitle": "Abhinavagupta's Bhairava Stotra",
+      "count": 1,
+      "date": "2025-09-10T08:45:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 4,
+      "date": "2025-09-10T19:45:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 3,
+      "date": "2025-09-09T08:00:00.000Z"
+    },
+    {
+      "stotraId": "4",
+      "stotraTitle": "Aṣṭottara Śatanāmāvalī of Baṭuka Bhairava",
+      "count": 1,
+      "date": "2025-09-09T20:15:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 1,
+      "date": "2025-09-07T08:30:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 2,
+      "date": "2025-09-06T08:15:00.000Z"
+    },
+    {
+      "stotraId": "2",
+      "stotraTitle": "Abhinavagupta's Bhairava Stotra",
+      "count": 1,
+      "date": "2025-09-06T19:30:00.000Z"
+    },
+    {
+      "stotraId": "5",
+      "stotraTitle": "Bhairava Tandava Stotra",
+      "count": 1,
+      "date": "2025-09-05T08:45:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 2,
+      "date": "2025-09-04T08:00:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 6,
+      "date": "2025-09-04T20:00:00.000Z"
+    },
+    {
+      "stotraId": "2",
+      "stotraTitle": "Abhinavagupta's Bhairava Stotra",
+      "count": 1,
+      "date": "2025-09-03T08:30:00.000Z"
+    },
+    {
+      "stotraId": "4",
+      "stotraTitle": "Aṣṭottara Śatanāmāvalī of Baṭuka Bhairava",
+      "count": 1,
+      "date": "2025-09-02T08:15:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 3,
+      "date": "2025-09-02T19:45:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 1,
+      "date": "2025-09-01T08:00:00.000Z"
+    },
+    {
+      "stotraId": "5",
+      "stotraTitle": "Bhairava Tandava Stotra",
+      "count": 1,
+      "date": "2025-08-29T08:30:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 8,
+      "date": "2025-08-28T08:00:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 2,
+      "date": "2025-08-28T19:30:00.000Z"
+    },
+    {
+      "stotraId": "2",
+      "stotraTitle": "Abhinavagupta's Bhairava Stotra",
+      "count": 1,
+      "date": "2025-08-27T08:15:00.000Z"
+    },
+    {
+      "stotraId": "4",
+      "stotraTitle": "Aṣṭottara Śatanāmāvalī of Baṭuka Bhairava",
+      "count": 2,
+      "date": "2025-08-26T08:30:00.000Z"
+    },
+    {
+      "stotraId": "3",
+      "stotraTitle": "Hanuman Chalisa",
+      "count": 4,
+      "date": "2025-08-24T08:00:00.000Z"
+    },
+    {
+      "stotraId": "1",
+      "stotraTitle": "Kāla Bhairava Aṣṭakam",
+      "count": 1,
+      "date": "2025-08-23T19:00:00.000Z"
+    }
+  ],
+  "gratitude_notes": [
+    {
+      "note": "Grateful for a peaceful morning meditation",
+      "date": "2025-09-13T06:30:00.000Z"
+    },
+    {
+      "note": "Thankful for family's health and happiness",
+      "date": "2025-09-12T20:00:00.000Z"
+    }
+  ],
+  "goals_list": [
+    {
+      "goal": "Complete 108 malas this month",
+      "completed": false,
+      "date": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "goal": "Recite Hanuman Chalisa daily",
+      "completed": false,
+      "date": "2025-09-01T00:00:00.000Z"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import Slider from '@react-native-community/slider';
 import { AudioPlayer as PlayerInstance } from 'expo-audio';
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 type AudioPlayerProps = {
@@ -26,6 +26,13 @@ const formatTime = (millis: number | null) => {
 export default function AudioPlayer({ player, status }: AudioPlayerProps) {
   const [wasPlayingBeforeSeek, setWasPlayingBeforeSeek] = useState(false);
   const [isChangingRate, setIsChangingRate] = useState(false);
+
+  // Enable pitch correction for natural-sounding audio at different speeds
+  useEffect(() => {
+    if (player && player.shouldCorrectPitch !== undefined) {
+      player.shouldCorrectPitch = true;
+    }
+  }, [player]);
 
   const togglePlayback = useCallback(() => {
     if (!player || isChangingRate) return;
